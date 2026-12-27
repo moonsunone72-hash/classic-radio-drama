@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#241A2E"/><stop offset="1" stop-color="#120E18"/></linearGradient>
+    <radialGradient id="sp"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".55"/><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="250" r="220" fill="url(#sp)"/>
+  <path d="M0 140 Q128 40 256 140 Q384 40 512 140 V300 Q384 210 256 300 Q128 210 0 300 Z" fill="#5A1B2E"/>
+  <path d="M0 0 H150 Q96 130 76 250 Q58 380 70 512 H0 Z" fill="#6B2034"/>
+  <path d="M512 0 H362 Q416 130 436 250 Q454 380 442 512 H512 Z" fill="#6B2034"/>
+  <path d="M22 160 Q74 186 128 160" fill="none" stroke="#E5B869" stroke-width="14" stroke-linecap="round"/>
+  <path d="M490 160 Q438 186 384 160" fill="none" stroke="#E5B869" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="256" cy="470" rx="170" ry="24" fill="#000" opacity=".35"/>
+  <path d="M256 176 Q332 176 332 262 Q332 362 256 402 Q180 362 180 262 Q180 176 256 176 Z" fill="#E5B869" stroke="#7E5E28" stroke-width="6"/>
+  <path d="M256 176 Q332 176 332 262 Q332 362 256 402 Q180 362 180 262 Q180 176 256 176 Z" fill="none" stroke="#FFF2C2" stroke-width="3" opacity=".5"/>
+  <path d="M220 252 Q232 236 246 252 Q232 262 220 252 Z M292 252 Q280 236 266 252 Q280 262 292 252 Z" fill="#16121A"/>
+  <circle cx="233" cy="268" r="8" fill="#16121A"/><circle cx="279" cy="268" r="8" fill="#16121A"/>
+  <path d="M224 306 Q256 342 288 306" fill="none" stroke="#16121A" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="196" cy="296" r="12" fill="#D87A8A" opacity=".55"/><circle cx="316" cy="296" r="12" fill="#D87A8A" opacity=".55"/>
+  <path d="M120 96 l10 22 24 3 -18 17 4 24 -20 -12 -20 12 4 -24 -18 -17 24 -3 z" fill="#F6D98E"/>
+  <path d="M392 110 l7 15 17 2 -12 12 3 17 -14 -8 -14 8 3 -17 -12 -12 17 -2 z" fill="#F6D98E" opacity=".85"/>
+</svg>

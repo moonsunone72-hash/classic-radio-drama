@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "고전 소설 오디오 드라마관",
+  "short_name": "고전극장",
+  "description": "잠자리에도, 출퇴근길에도 듣는 고전 소설 오디오 드라마극장 — 셜록 홈즈 · 서유기 6인 성우 풀 캐스트 드라마 2편(14~15분) + 고전 6작품, 1시간 연속 듣기.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#16121A",
+  "theme_color": "#16121A",
+  "categories": ["books", "education", "entertainment"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
