@@ -2,7 +2,7 @@
    앱 셸(페이지·글꼴·아이콘)은 캐시 우선으로 바로 열리고,
    오디오 드라마(MP3)는 첫 방문에 받지 않고 그 작품을 열어 들을 때 한 편씩 받아 캐시한다.
    파일을 바꿔 배포할 때는 아래 CACHE 이름의 버전을 올린다. */
-const CACHE = 'classic-radio-drama-v1';
+const CACHE = 'classic-radio-drama-v2';
 const AUDIO_CACHE = CACHE + '-audio';
 const CORE = [
   './',
